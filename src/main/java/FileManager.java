@@ -1,4 +1,3 @@
-
 package main.java;
 
 import javax.swing.*;
@@ -10,7 +9,11 @@ import java.time.format.DateTimeFormatter;
 import java.util.List;
 
 public class FileManager {
-
+    /*
+    This part is crucial because it formats all the entries into a way so that it's easy for
+    the program to identify whether a file came from this program or not. Allowing the program to name
+    the files itself means it creates its own organized storage system that's easy for the program to recognize.
+     */
     public void saveEntry(JournalEntry entry) {
         JFileChooser fileChooser = new JFileChooser();
 
@@ -68,7 +71,9 @@ public class FileManager {
                     "There was an error saving your journal entry.");
         }
     }
-
+/* This code here just further explains why the code above is so important. Since we stored each entry as a File,
+it allows for us to reopen and edit each individual entry that a user makes no matter how many entries there may be.
+ */
     public JournalEntry loadEntry() {
         JFileChooser fileChooser = new JFileChooser();
         fileChooser.setDialogTitle("Open Journal Entry");

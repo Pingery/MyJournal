@@ -1,4 +1,3 @@
-
 package main.java;
 
 import javax.swing.*;
@@ -14,6 +13,10 @@ public class JournalEditor {
     private FileManager fileManager;
     private JournalEntry journalEntry;
 
+    /* This class is extremely, extremely important because it's the main aspect of this program.
+    This opens up a UI for the user to type their entry on. It works with a bunch of the other classes
+    in order to make this happen and is in my opinion the "glue" for this project.
+     */
     public JournalEditor(ArrayList<JournalSection> sections) {
         this.sections = sections;
         this.currentSectionIndex = 0;
