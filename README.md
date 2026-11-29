@@ -39,3 +39,6 @@ The goal of this project is to create a journaling program. With the mental heal
 6. Find and double click the "MyJournal" folder. This should load all the code into IntelliJ. 
 7. In the left menu, enter the "src" folder and go to "Main.java". 
 8. Click the run button at the top to run the program.
+
+## Demo
+Link: https://youtu.be/DQ_6-O3VSW0
